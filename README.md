@@ -1,85 +1,45 @@
-<div align="center">
-  <img src="HexaArmMedium-Solidworks.png" width="600" alt="HexaArm Medium Pro CAD Render"/>
-</div>
+<p align="center">
+  <img src="docs/banner.jpg" width="100%" alt="HexaArm Medium: six axes, 6 kg, 1200 mm">
+</p>
 
-<h1 align="center">HexaArm Medium Pro</h1>
+<p align="center">
+  <a href="mailto:contact@hexakinetica.com"><img src="docs/write.png" height="52" alt="Write to us"></a>
+  &nbsp;
+  <a href="https://github.com/hexakinetica/HexaStudio-Desktop"><img src="docs/download.png" height="52" alt="Download HexaStudio for Windows"></a>
+</p>
 
-<div align="center">
-    <img src="https://img.shields.io/badge/Status-CAD_Ready_/_Under_Development-blue?style=for-the-badge" alt="Status">
-    <img src="https://img.shields.io/badge/Type-Medium--Class_Robot_Arm-black?style=for-the-badge" alt="Type">
-</div>
+HexaArm Medium is an industrial six-axis arm for welding, coating, machine tending, inspection and assembly. The arm, its control cabinet and its software are designed together.
 
----
-
-## Medium-Class Robot Arm Platform
-
-**HexaArm Medium Pro** is the target medium-class robot arm platform of the HexaKinetica project.
-
-It defines the next step after the Mini Maker \ Pro and Hybrid validation platforms: a larger robot arm architecture built around real mechanical design, motion control, controller hardware, and operator software.
-
-This repository documents the design direction and system architecture of the Medium Pro platform.
-
----
-
-## Project Status
-
-**Status:** CAD ready / under development
-
-The mechanical concept has been developed in CAD and is used as the reference direction for the next stage of the HexaKinetica platform.
-
-This repository is currently an overview and development reference.
----
-
-## Target Direction
-
-HexaArm Medium Pro is being developed as a larger robot arm platform connected to the HexaKinetica control ecosystem.
-
-The intended architecture includes:
-
-- medium-class robot arm mechanics
-- industrial servo-based actuation
-- EtherCAT motion control
-- external controller cabinet
-- integration with HexaCore controller architecture
-- integration with HexaStudio operator software
-- CAD-driven development workflow
-
----
-
-## Target Specifications
-
-| Feature | Target |
+| | |
 |---|---|
-| **Class** | Medium robot arm platform |
-| **Payload** | ~6 kg target |
-| **Reach** | ~1100–1300 mm target |
-| **Actuation** | Industrial servo architecture |
-| **Motion Control** | EtherCAT-based |
-| **Controller** | External HexaCore cabinet |
-| **Status** | CAD concept / under development |
+| Payload | 6 kg |
+| Reach | 1200 mm |
+| Axes | 6 |
+| Joints | Servo motor, strain-wave gear and brake |
+| Body | Aluminium |
+| Control | [HexaCore](https://github.com/hexakinetica/HexaCore) cabinet, drives on EtherCAT |
+| Programming | [HexaStudio](https://github.com/hexakinetica/HexaStudio), without code |
 
-Specifications may change during validation and prototype development.
+## Every joint is a module
 
----
+<p align="center">
+  <img src="docs/joints.jpg" width="100%" alt="The upper arm and wrist taken apart: motors, gears and housings">
+</p>
 
-## System Context
+Each joint is one module with its motor, gear and brake.
 
-HexaArm Medium Pro is not developed as a standalone object. It is part of the wider HexaKinetica platform.
+## Where it stands
 
-Related projects:
+In 2026 we validate the hardware and run pilot projects with partners. Series production is planned for 2027. The numbers above may still change during validation.
 
-- **[HexaCore](https://github.com/hexakinetica/HexaCore)** — controller architecture
-- **[HexaStudio](https://github.com/hexakinetica/HexaStudio)** — operator interface and simulation environment
-- **[HexaMotion](https://github.com/hexakinetica/HexaMotion)** — motion control software foundation
-- **[HexaArm Mini Maker](https://github.com/hexakinetica/HexaArm-Mini)** — open hardware desktop platform
-- **[HexaArm Hybrid](https://github.com/hexakinetica/HexaArm-Hybrid)** — actuator and control validation platform
+## Drive it now
 
----
+The arm is simulated inside [HexaStudio Desktop](https://github.com/hexakinetica/HexaStudio-Desktop), free for Windows. Teach it a program and run it on your PC.
 
+<br>
 
-## Contact
-
-#### contact@hexakinetica.com
-
-GitHub:  [@hexakinetica](https://github.com/hexakinetica)  
-YouTube: [@Hexakinetica](https://www.youtube.com/@Hexakinetica)
+<p align="center">
+  <a href="https://www.hexakinetica.com">hexakinetica.com</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@hexakinetica">YouTube</a> &nbsp;·&nbsp;
+  <a href="mailto:contact@hexakinetica.com">contact@hexakinetica.com</a>
+</p>
