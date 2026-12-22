@@ -20,6 +20,21 @@ HexaArm Medium is an industrial six-axis arm for welding, coating, machine tendi
 | Control | [HexaCore](https://github.com/hexakinetica/HexaCore) cabinet, drives on EtherCAT |
 | Programming | [HexaStudio](https://github.com/hexakinetica/HexaStudio), without code |
 
+<p align="center">
+  <img src="docs/views.jpg" width="100%" alt="HexaArm Medium in three poses">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/wrist.jpg" alt="The wrist and the tool flange"></td>
+    <td width="50%"><img src="docs/shoulder.jpg" alt="The shoulder joint"></td>
+  </tr>
+  <tr>
+    <td valign="top">The wrist and the flange for the tool.</td>
+    <td valign="top">The shoulder: bare aluminium, with the motors under black covers.</td>
+  </tr>
+</table>
+
 ## Every joint is a module
 
 <p align="center">
